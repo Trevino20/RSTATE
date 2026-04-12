@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Trident BKC – Luxury Residences, Badlapur</title>
+<title>Trident Vrindavan – Luxury Residences, Badlapur</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
@@ -316,9 +316,9 @@ const IC = {
 const EnquireCtx = React.createContext(() => {});
 
 /* ─────────────────────────────────────────────
-   BKC LOGO SVG (matches screenshot exactly)
+   Vrindavan LOGO SVG (matches screenshot exactly)
 ───────────────────────────────────────────── */
-function BkcLogo() {
+function VrindavanLogo() {
   return (
     <svg viewBox="0 0 220 110" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
       {/* Arch / dome shapes */}
@@ -340,8 +340,8 @@ function BkcLogo() {
       <line x1="60" y1="88" x2="160" y2="88" stroke="#d4a843" strokeWidth="2.5"/>
       {/* Tick mark on top of centre */}
       <path d="M106 20 L110 14 L114 20" fill="none" stroke="#d4a843" strokeWidth="2"/>
-      {/* BKC text */}
-      <text x="110" y="104" textAnchor="middle" fontFamily="'Playfair Display',serif" fontSize="11" fontWeight="700" letterSpacing="2" fill="#d4a843">BKC</text>
+      {/* Vrindavan text */}
+      <text x="110" y="104" textAnchor="middle" fontFamily="'Playfair Display',serif" fontSize="11" fontWeight="700" letterSpacing="2" fill="#d4a843">Vrindavan</text>
     </svg>
   );
 }
@@ -384,7 +384,7 @@ function EnquireModal({ onClose }) {
         {/* Logo area */}
         <div className="flex flex-col items-center pt-8 pb-5 px-6" style={{borderBottom:'1px solid rgba(212,168,67,.15)'}}>
           <div className="w-28 h-14 mb-2">
-            <BkcLogo/>
+            <VrindavanLogo/>
           </div>
           <div className="flex items-center gap-3 mt-1">
             <div className="h-px w-10" style={{background:'linear-gradient(to right,transparent,#d4a843)'}}/>
@@ -458,11 +458,11 @@ function EnquireModal({ onClose }) {
 }
 
 const SLIDES = [
-  { url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80&auto=format&fit=crop', caption: 'Luxury Living Redefined' },
-  { url: 'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1600&q=80&auto=format&fit=crop', caption: 'Panoramic City Views' },
-  { url: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=1600&q=80&auto=format&fit=crop', caption: 'Premium Residences' },
-  { url: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80&auto=format&fit=crop', caption: 'World-Class Amenities' },
-  { url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80&auto=format&fit=crop', caption: 'Crafted for Excellence' },
+  { url: 'asset/VRINDAVAN GARDEN 01.jpg.jpeg', caption: 'Luxury Living Redefined' },
+  { url: 'asset/VRANDAVN WIDE ANGLE NIGHT  VIEW 02.jpg.jpeg', caption: 'Panoramic City Views' },
+  { url: 'asset/VRANDAVAN DAY DEC 3 SEND.jpg.jpeg', caption: 'Premium Residences' },
+  { url: 'asset/VRINDAVAN ARIAL DAY.jpg.jpeg', caption: 'World-Class Amenities' },
+  { url: 'asset/VRANDAVN WIDE ANGLE NIGHT  VIEW 02.jpg.jpeg', caption: 'Crafted for Excellence' },
 ];
 
 /* ─────────────────────────────────────────────
@@ -497,7 +497,7 @@ function Navbar() {
             </div>
             <div>
               <p className="font-display text-cr text-sm font-semibold tracking-widest leading-none">Trident</p>
-              <p className="text-gd-400 tracking-widest leading-none mt-0.5" style={{fontSize:'.58rem'}}>BKC RESIDENCES</p>
+              <p className="text-gd-400 tracking-widest leading-none mt-0.5" style={{fontSize:'.58rem'}}>Vrindavan RESIDENCES</p>
             </div>
           </div>
 
@@ -575,7 +575,7 @@ function Hero() {
                 Trident
               </h1>
               <h1 className="font-display text-[3.5rem] sm:text-[5rem] lg:text-[6.5rem] xl:text-[7.5rem] leading-[.88] tgold mb-6">
-                BKC
+                Vrindavan
               </h1>
               <div className="flex items-center gap-3 mb-4">
                 <span className="text-gd-400 text-xs">{IC.loc}</span>
@@ -672,7 +672,7 @@ function Overview() {
             Trident Group is a trusted name in real estate, known for delivering quality-driven residential and commercial developments across Mumbai and Navi Mumbai. With decades of experience, the group has consistently focused on timely delivery, transparent practices, and customer satisfaction.
           </p>
           <p className="text-cr/55 sm:text-base text-sm leading-relaxed">
-            The Trident BKC Project is thoughtfully planned by elite master designers, landscape architects, and structural experts — in one of the most dynamic business destinations. Driven by innovation and excellence, every aspect is crafted to meet the evolving needs of professionals and customers seeking long-term value.
+            The Trident Vrindavan Project is thoughtfully planned by elite master designers, landscape architects, and structural experts — in one of the most dynamic business destinations. Driven by innovation and excellence, every aspect is crafted to meet the evolving needs of professionals and customers seeking long-term value.
           </p>
         </div>
         <div className="sr d5 mt-14 grid grid-cols-2 sm:grid-cols-4 gap-5">
@@ -848,13 +848,13 @@ function FloorPlan() {
   const openModal = React.useContext(EnquireCtx);
   const [modal, setModal] = useState(null);
   const plans = [
-    { label:'Master Layout', sub:'Site Overview', img:'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 1 – 1 BHK', sub:'1st Floor Typical', img:'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 1 – 2 BHK', sub:'2nd–12th Floor', img:'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 1 – 3 BHK', sub:'13th–16th Floor', img:'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 2 – 1 BHK', sub:'1st Floor Typical', img:'https://images.unsplash.com/photo-1565182999561-18d7dc61c393?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 2 – 2 BHK', sub:'2nd–17th Floor', img:'https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&q=70&auto=format&fit=crop' },
-    { label:'Tower 2 – 3 BHK', sub:'12th–17th Floor', img:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=70&auto=format&fit=crop' },
+    { label:'WING - A', sub:'10TH FLOOR PLAN', img:'asset/Untitled design (1).png' },
+    { label:'WING - A', sub:'8th FLOOR PLAN', img:'asset/awing2.png' },
+    { label:'WING - B', sub:'10TH FLOOR PLAN', img:'asset/bwing1.png' },
+    { label:'WING - B', sub:'8th FLOOR PLAN', img:'asset/bwing2.png' },
+    { label:'WING - C', sub:'12TH FLOOR PLAN', img:'asset/cwing1.png' },
+    { label:'WING - C', sub:'8th FLOOR PLAN', img:'asset/cwing2.png' },
+    { label:'Tower 2 – 3 BHK', sub:'12th–17th Floor', img:'asset/A-wing.png' },
   ];
   return (
     <section id="floor-plan" className="py-20 lg:py-32 bg-dp-900">
@@ -916,12 +916,12 @@ function FloorPlan() {
 function Gallery() {
   const [lb, setLb] = useState(null);
   const imgs = [
-    { src:'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=75&auto=format&fit=crop', cap:'Living Room' },
-    { src:'https://images.unsplash.com/photo-1617104678098-de229db51175?w=800&q=75&auto=format&fit=crop', cap:'Master Bedroom' },
-    { src:'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=75&auto=format&fit=crop', cap:'Kitchen' },
-    { src:'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=75&auto=format&fit=crop', cap:'Swimming Pool' },
-    { src:'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=75&auto=format&fit=crop', cap:'Facade View' },
-    { src:'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=75&auto=format&fit=crop', cap:'Lobby' },
+    { src:'asset/ABHINAV AVASTHI  VIEW 01.jpg.jpeg', cap:'Living Room' },
+    { src:'asset/VRINDAVAN GARDEN 01.jpg.jpeg', cap:'Master Bedroom' },
+    { src:'asset/VRINDAVAN MANDIR.jpg.jpeg', cap:'Kitchen' },
+    { src:'asset/VRINDAVAN SWIMING POOL 1.jpg.jpeg', cap:'Swimming Pool' },
+    { src:'asset/VRANDAVN WIDE ANGLE NIGHT  VIEW 02.jpg.jpeg', cap:'Facade View' },
+    { src:'asset/VRINDAVAN ARIAL DAY.jpg.jpeg', cap:'Lobby' },
   ];
   return (
     <section id="gallery" className="py-20 lg:py-32" style={{background:'linear-gradient(180deg,#1a0a2e,#2d1554 50%,#1a0a2e)'}}>
@@ -996,7 +996,7 @@ function Location() {
                 className="map-frame"
                 src="https://maps.google.com/maps?q=Badlapur+East+Maharashtra&t=&z=13&ie=UTF8&iwloc=&output=embed"
                 allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                title="Trident BKC Location"
+                title="Trident Vrindavan Location"
               />
               <div className="absolute bottom-4 right-4">
                 <button onClick={openModal} className="btn-gd text-xs py-0 h-10 px-4">View on Google Maps</button>
@@ -1111,7 +1111,7 @@ function Footer() {
                 </div>
                 <div>
                   <p className="font-display text-cr font-semibold tracking-widest text-sm leading-none">Trident</p>
-                  <p className="text-gd-400 tracking-widest mt-1 leading-none" style={{fontSize:'.58rem'}}>BKC RESIDENCES</p>
+                  <p className="text-gd-400 tracking-widest mt-1 leading-none" style={{fontSize:'.58rem'}}>Vrindavan RESIDENCES</p>
                 </div>
               </div>
               <div className="space-y-2.5 text-cr/50 text-sm">
@@ -1120,7 +1120,7 @@ function Footer() {
                   Survey No. 143/2A, Badlapur–Panvel Highway, Badlapur East, Maharashtra – 421503
                 </p>
                 <p className="flex items-center gap-2"><span className="text-gd-400">{IC.ph}</span>+91-XXXXXXXXXX</p>
-                <p className="flex items-center gap-2"><span className="text-gd-400">{IC.ml}</span>info@thankarbkc.com</p>
+                <p className="flex items-center gap-2"><span className="text-gd-400">{IC.ml}</span>info@Trident.com</p>
               </div>
               <div className="flex gap-2 mt-5">
                 {['f','in','tw','yt'].map(s => (
