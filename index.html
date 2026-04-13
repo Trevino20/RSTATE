@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trident Vrindavan | Premium Luxury Residences</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
@@ -28,8 +30,8 @@
             --text-muted: rgba(255, 255, 255, 0.75);
             --transition: all 0.4s ease;
             --transition-cubic: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            --card-width: 350px;
-            --card-height: 450px;
+            --card-width: 320px;
+            --card-height: 390px;
         }
 
         * {
@@ -38,7 +40,8 @@
             box-sizing: border-box;
         }
 
-        html, body {
+        html,
+        body {
             font-family: 'Poppins', sans-serif;
             background-color: var(--purple);
             color: var(--white);
@@ -458,8 +461,15 @@
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         /* ========================================
@@ -1188,14 +1198,29 @@
         }
 
         @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(40px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         @keyframes pulsePlay {
-            0% { box-shadow: 0 0 0 0 rgba(199, 139, 60, 0.7); }
-            70% { box-shadow: 0 0 0 25px rgba(199, 139, 60, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(199, 139, 60, 0); }
+            0% {
+                box-shadow: 0 0 0 0 rgba(199, 139, 60, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 25px rgba(199, 139, 60, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(199, 139, 60, 0);
+            }
         }
 
         /* ========================================
@@ -2219,6 +2244,7 @@
                 letter-spacing: 1.5px;
             }
         }
+
         /* ========================================
            POPUP MODAL
            ======================================== */
@@ -2373,20 +2399,23 @@
             .popup-box {
                 padding: 30px 20px;
             }
+
             .popup-form .popup-phone-group {
                 flex-direction: column;
             }
+
             .popup-form .popup-country-select {
                 flex: none;
                 width: 100%;
             }
+
             .popup-header .popup-logo {
                 width: 140px;
             }
         }
-
     </style>
 </head>
+
 <body>
 
     <!-- ========================================
@@ -2394,7 +2423,8 @@
          ======================================== -->
     <header class="navbar" id="navbar">
         <div class="logo">
-            <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250" alt="Trident Vrindavan" class="logo-img">
+            <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250"
+                alt="Trident Vrindavan" class="logo-img">
         </div>
         <nav class="nav-links" id="navLinks">
             <a href="#home">Home</a>
@@ -2420,9 +2450,15 @@
     <main class="hero" id="home">
         <section class="slider-container">
             <div class="slider" id="heroSlider">
-                <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20ARIAL%20DAY.jpg.jpeg?h=5195&w=8250')"></div>
-                <div class="slide" style="background-image: url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVAN%20DAY%20DEC%203%20SEND.jpg.jpeg?w=8100&h=5100')"></div>
-                <div class="slide" style="background-image: url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVAN%20DAY%20%20VIEW%20%20ALL%20WINGS.jpg.jpeg?w=7425&h=5443')"></div>
+                <div class="slide active"
+                    style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20ARIAL%20DAY.jpg.jpeg?h=5195&w=8250')">
+                </div>
+                <div class="slide"
+                    style="background-image: url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVAN%20DAY%20DEC%203%20SEND.jpg.jpeg?w=8100&h=5100')">
+                </div>
+                <div class="slide"
+                    style="background-image: url('https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVAN%20DAY%20%20VIEW%20%20ALL%20WINGS.jpg.jpeg?w=7425&h=5443')">
+                </div>
             </div>
 
             <button class="arrow prev" onclick="moveSlide(-1)">&#10094;</button>
@@ -2455,7 +2491,8 @@
                     </div>
                     <div class="consent-area">
                         <input type="checkbox" id="cbox" required checked>
-                        <label for="cbox">I consent to the use of provided data in accordance with the <span style="text-decoration: underline; cursor: pointer;">privacy policy</span></label>
+                        <label for="cbox">I consent to the use of provided data in accordance with the <span
+                                style="text-decoration: underline; cursor: pointer;">privacy policy</span></label>
                     </div>
                     <button type="submit" class="btn-submit">Get It Now</button>
                 </form>
@@ -2471,9 +2508,16 @@
             <h2 class="divider-title">Overview</h2>
             <h3 class="main-subheading">A Township Designed To Complete Every Part Of Your Life</h3>
             <p class="overview-text">
-                Trident Group is a trusted name in the real estate industry, known for delivering quality-driven residential and commercial developments across Mumbai and Navi Mumbai. With decades of experience, the group has consistently focused on timely delivery, transparent practices, and customer satisfaction.
+                Trident Group Real Estate is a trusted name in quality construction, committed to creating thoughtfully
+                planned homes and commercial spaces that deliver long-term value. With a strong foundation built on
+                transparency, integrity, and customer satisfaction, the group has consistently aimed to redefine modern
+                living while staying rooted in trust.
                 <br><br>
-                The Trident Vrindavan Project is a reflection of this commitment thoughtfully planned to offer modern design, functional spaces, and superior connectivity in one of the most dynamic business destinations. Driven by innovation and excellence, Trident Group believes in creating developments that go beyond structures—spaces that enhance lifestyles, productivity, and future growth.
+                Trident Vrindavan is a reflection of this commitment — Badlapur's first spiritually inspired township,
+                thoughtfully planned to offer a divine living experience, superior design, and exceptional connectivity
+                in one of the region's fastest-growing residential destinations. Every detail of this landmark
+                development has been crafted to cater to the evolving needs of families, professionals, and investors
+                seeking lasting value.
             </p>
         </header>
 
@@ -2481,21 +2525,22 @@
             <div class="highlights-column">
                 <h3 class="highlights-title">Highlights</h3>
                 <ul class="highlights-list">
-                    <li>Iconic Luxury Tower With A Striking Architectural Presence</li>
-                    <li>Retails &amp; Essential Stores At The Base For Everyday Convenience</li>
-                    <li>Designer Lobby With Elegant, Premium Finishes</li>
-                    <li>Exclusive 17 Storey Residential Tower</li>
-                    <li>1, 2 &amp; 3 BHK Options With Jodi Configurations</li>
-                    <li>Optimised Layouts For Maximum Usable Spaces</li>
-                    <li>Natural Light &amp; Ventilation In Every Room</li>
-                    <li>Panoramic Views Across Badlapur's Evolving Skyline</li>
+                    <li>BADLAPUR’S FIRST SPIRITUAL BASED TOWNSHIP</li>
+                    <li>LUXURIOUS 1 , 2 & 3BHK RESIDENCES</li>
+                    <li>ICONIC 10 AND 13 STOREY RESIDENTIAL TOWER</li>
+                    <li>A LANDMARK ADDRESS IN A PRIME LOCATION</li>
+                    <li>STUNNING SKYLINE VIEWS</li>
+                    <li>Grand Royal Lobby with Premium Finishes</li>
+                    <li>24×7 CCTV Surveillance for Complete Safety</li>
+                    <li>Advanced Biometric Door Lock System</li>
                 </ul>
                 <button class="btn-gold popup-trigger" data-title="Request Brochure">Request Brochure</button>
             </div>
 
             <div class="image-column">
                 <div class="building-card">
-                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVN%20WIDE%20ANGLE%20NIGHT%20%20VIEW%2002.jpg.jpeg?w=8100&h=5100" alt="Luxury Building Architecture">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVN%20WIDE%20ANGLE%20NIGHT%20%20VIEW%2002.jpg.jpeg?w=8100&h=5100"
+                        alt="Luxury Building Architecture">
                 </div>
             </div>
         </div>
@@ -2527,62 +2572,67 @@
         <div class="floorplan-grid" id="cardGrid">
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Master Layout">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/A-wing.png" alt="A Wing Floor Plan ">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Master Layout</p>
+                <p class="card-title">Wing A </br> (1st to 7th, 9th & 10th Floor Plan)</p>
             </div>
 
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Typical Floor Plan Tower 1 - 1st Floor">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/awing2.png"
+                        alt="8th Floor Plan A Wing">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Typical Floor Plan Tower 1<br>1st Floor</p>
+                <p class="card-title">Wing A </br>(8th Floor Plan)</p>
             </div>
 
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Typical Floor Plan Tower 1 - 2nd-16th Floor">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/bwing1.png"
+                        alt="B Wing Floor Plan">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Typical Floor Plan Tower 1<br>2nd - 16th Floor</p>
+                <p class="card-title">Wing B </br> (1st to 7th, 9th & 10th Floor Plan)</p>
             </div>
 
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Typical Floor Plan Tower 2 (A & B) - 1st Floor">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/bwing2.png"
+                        alt="B Wing Floor Plan - 8th Floor">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Typical Floor Plan Tower 2 (A &amp; B)<br>1st Floor</p>
+                <p class="card-title"> Wing B </br>(8th Floor Plan)</p>
             </div>
 
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Typical Floor Plan Tower 2 (C & D) - 1st Floor">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/cwing1.png"
+                        alt="C Wing Floor Plan">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Typical Floor Plan Tower 2 (C &amp; D)<br>1st Floor</p>
+                <p class="card-title">Wing C </br> (1st to 7th, 9th to 12th Floor Plan)</p>
             </div>
 
             <div class="floorplan-card">
                 <div class="fp-image-container">
-                    <img src="https://TridentVrindavan.in/assets/images/floorplan/price.webp" alt="Typical Floor Plan Tower 2 - 2nd-17th Floor">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/cwing2.png"
+                        alt="C Wing Floor Plan - 8th Floor">
                     <div class="fp-card-overlay">
-                        <button class="overlay-btn">Typical Floor Plan Tower 1</button>
+                        <button class="overlay-btn">Typical Floor Plan</button>
                     </div>
                 </div>
-                <p class="card-title">Typical Floor Plan Tower 2<br>2nd - 17th Floor</p>
+                <p class="card-title">Wing C </br> (8th Floor Plan)</p>
             </div>
         </div>
     </section>
@@ -2599,34 +2649,53 @@
 
         <div class="slider-wrapper">
             <button class="nav-btn prev-amenity" id="prevBtn" aria-label="Previous">
-                <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                <svg viewBox="0 0 24 24">
+                    <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+                </svg>
             </button>
 
             <div class="slider-track" id="sliderTrack">
                 <div class="amenity-card">
-                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=800" alt="Multipurpose Hall">
-                    <div class="amenity-overlay"><h3>Multipurpose Hall</h3></div>
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&q=80&w=800"
+                        alt="Multipurpose Hall">
+                    <div class="amenity-overlay">
+                        <h3>Community Hall</h3>
+                    </div>
                 </div>
                 <div class="amenity-card">
-                    <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=800" alt="Infinity Pool">
-                    <div class="amenity-overlay"><h3>Infinity Pool</h3></div>
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20SWIMING%20POOL%201.jpg.jpeg"
+                        alt="Infinity Pool">
+                    <div class="amenity-overlay">
+                        <h3>Swimming Pool</h3>
+                    </div>
                 </div>
                 <div class="amenity-card">
-                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=800" alt="Open Amphitheatre">
-                    <div class="amenity-overlay"><h3>Open Amphitheatre</h3></div>
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20MANDIR.jpg.jpeg"
+                        alt="Open Amphitheatre">
+                    <div class="amenity-overlay">
+                        <h3>Krishna Mandir</h3>
+                    </div>
                 </div>
                 <div class="amenity-card">
-                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" alt="Fitness Center">
-                    <div class="amenity-overlay"><h3>Fitness Center</h3></div>
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800"
+                        alt="Fitness Center">
+                    <div class="amenity-overlay">
+                        <h3>Fitness Center</h3>
+                    </div>
                 </div>
                 <div class="amenity-card">
-                    <img src="https://images.unsplash.com/photo-1595113316349-9fa4ee24f884?auto=format&fit=crop&q=80&w=800" alt="Kids Play Area">
-                    <div class="amenity-overlay"><h3>Kids Play Area</h3></div>
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20GARDEN%2001.jpg.jpeg"
+                        alt="Kids Play Area">
+                    <div class="amenity-overlay">
+                        <h3>VRINDAVAN GARDEN</h3>
+                    </div>
                 </div>
             </div>
 
             <button class="nav-btn next-amenity" id="nextBtn" aria-label="Next">
-                <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                <svg viewBox="0 0 24 24">
+                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                </svg>
             </button>
         </div>
     </section>
@@ -2643,7 +2712,7 @@
             </div>
 
             <div class="video-container" id="playVideo">
-                <img src="https://i.ytimg.com/vi/rj3p3mkYbz4/maxresdefault.jpg" alt="Walkthrough Preview">
+                <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVN%20WIDE%20ANGLE%20NIGHT%20%20VIEW%2002.jpg.jpeg" alt="Walkthrough Preview">
                 <div class="play-overlay">
                     <div class="play-circle">
                         <i class="fa-solid fa-play"></i>
@@ -2677,35 +2746,43 @@
 
             <div class="gallery-grid" id="galleryGrid">
                 <div class="gallery-item featured" data-category="exterior">
-                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=1200" alt="Tower Elevation" loading="lazy">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRANDAVN%20WIDE%20ANGLE%20NIGHT%20%20VIEW%2002.jpg.jpeg"
+                        alt="Tower Elevation" loading="lazy">
                     <div class="gallery-item-overlay"><span>Tower Elevation</span></div>
                 </div>
                 <div class="gallery-item" data-category="interior">
-                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800" alt="Living Room" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=800"
+                        alt="Living Room" loading="lazy">
                     <div class="gallery-item-overlay"><span>Living Room</span></div>
                 </div>
                 <div class="gallery-item" data-category="interior">
-                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800" alt="Master Bedroom" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800"
+                        alt="Master Bedroom" loading="lazy">
                     <div class="gallery-item-overlay"><span>Master Bedroom</span></div>
                 </div>
                 <div class="gallery-item" data-category="amenities">
-                    <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&q=80&w=800" alt="Swimming Pool" loading="lazy">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20SWIMING%20POOL%201.jpg.jpeg"
+                        alt="Swimming Pool" loading="lazy">
                     <div class="gallery-item-overlay"><span>Swimming Pool</span></div>
                 </div>
                 <div class="gallery-item" data-category="exterior">
-                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" alt="Building Facade" loading="lazy">
-                    <div class="gallery-item-overlay"><span>Building Facade</span></div>
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20MANDIR.jpg.jpeg"
+                        alt="Krishna Mandir" loading="lazy">
+                    <div class="gallery-item-overlay"><span>Krishna Mandir</span></div>
                 </div>
                 <div class="gallery-item" data-category="amenities">
-                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800" alt="Fitness Center" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=800"
+                        alt="Fitness Center" loading="lazy">
                     <div class="gallery-item-overlay"><span>Fitness Center</span></div>
                 </div>
                 <div class="gallery-item" data-category="aerial">
-                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" alt="Aerial View" loading="lazy">
+                    <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/VEDCODE/VRINDAVAN%20ARIAL%20DAY.jpg.jpeg"
+                        alt="Aerial View" loading="lazy">
                     <div class="gallery-item-overlay"><span>Aerial View</span></div>
                 </div>
                 <div class="gallery-item" data-category="interior">
-                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800" alt="Kitchen" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
+                        alt="Kitchen" loading="lazy">
                     <div class="gallery-item-overlay"><span>Modern Kitchen</span></div>
                 </div>
             </div>
@@ -2734,8 +2811,7 @@
             <div class="map-wrapper">
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.845422842018!2d73.2384666!3d19.1144444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7930055555555%3A0x6b864073e5a5a5a5!2sTrident%20Vrindavan!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                    allowfullscreen=""
-                    loading="lazy">
+                    allowfullscreen="" loading="lazy">
                 </iframe>
             </div>
 
@@ -2748,20 +2824,24 @@
                     <div class="accordion-content">
                         <ul class="location-list">
                             <li class="location-row">
-                                <span>Proposed Panvel Highway</span>
+                                <span>UPCOMING BADLAPUR - PANVEL ROAD</span>
                                 <span class="time-badge">0 min</span>
                             </li>
                             <li class="location-row">
-                                <span>Badlapur-Katai Road</span>
-                                <span class="time-badge">0 min</span>
+                                <span>UPCOMING CHIKHLOI STATION</span>
+                                <span class="time-badge">10 min</span>
                             </li>
                             <li class="location-row">
-                                <span>Chikhloli Railway Station</span>
+                                <span>KALYAN-BADLAPUR ROAD</span>
                                 <span class="time-badge">5 mins</span>
                             </li>
                             <li class="location-row">
                                 <span>Badlapur Railway Station</span>
-                                <span class="time-badge">9 mins</span>
+                                <span class="time-badge">15 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>BADLAPUR-KATAI ROAD</span>
+                                <span class="time-badge">5 mins</span>
                             </li>
                         </ul>
                     </div>
@@ -2775,14 +2855,23 @@
                     <div class="accordion-content">
                         <ul class="location-list">
                             <li class="location-row">
-                                <span>Podar International School</span>
-                                <span class="time-badge">10 mins</span>
+                                <span>PNew English School</span>
+                                <span class="time-badge">1 mins</span>
                             </li>
                             <li class="location-row">
-                                <span>Don Bosco High School</span>
-                                <span class="time-badge">12 mins</span>
+                                <span>Shri Narayana School</span>
+                                <span class="time-badge">3 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>Aniruddha International School </span>
+                                <span class="time-badge">4 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>Carmel Convent High School</span>
+                                <span class="time-badge">8 mins</span>
                             </li>
                         </ul>
+
                     </div>
                 </div>
 
@@ -2794,12 +2883,28 @@
                     <div class="accordion-content">
                         <ul class="location-list">
                             <li class="location-row">
-                                <span>DMart</span>
-                                <span class="time-badge">8 mins</span>
+                                <span>UPCOMING MOVIE THEATRE</span>
+                                <span class="time-badge">5 mins</span>
                             </li>
                             <li class="location-row">
-                                <span>Shivaaji Chowk</span>
+                                <span>DMart</span>
+                                <span class="time-badge">10 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>MAX SHOPPING</span>
                                 <span class="time-badge">15 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>TANDOOR RAO</span>
+                                <span class="time-badge">1 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>KONDESHWAR WATERFALLS</span>
+                                <span class="time-badge">15 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>MCDONALD’S</span>
+                                <span class="time-badge">6 mins</span>
                             </li>
                         </ul>
                     </div>
@@ -2813,12 +2918,24 @@
                     <div class="accordion-content">
                         <ul class="location-list">
                             <li class="location-row">
-                                <span>Kimaya Multispeciality Hospital</span>
+                                <span>BALAJI MULTI SPECIALITY HOSPITAL</span>
+                                <span class="time-badge">2 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>ETRIX MULTI SPECIALITY HOSPITAL</span>
+                                <span class="time-badge">3 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>MAXCARE HOSPITAL</span>
+                                <span class="time-badge">4 mins</span>
+                            </li>
+                            <li class="location-row">
+                                <span>NEW DHANVANTARI HOSPITAL</span>
                                 <span class="time-badge">5 mins</span>
                             </li>
                             <li class="location-row">
-                                <span>Dhanwantari Hospital</span>
-                                <span class="time-badge">7 mins</span>
+                                <span>DENTLE CARE HOSPITAL</span>
+                                <span class="time-badge">5 mins</span>
                             </li>
                         </ul>
                     </div>
@@ -2844,21 +2961,30 @@
 
             <div class="description-wrapper">
                 <p id="footerText" class="description-text collapsed">
-                    Founded in 1991, Trident Group is one of India's trusted real estate developers with over 60+ completed projects. Guided by Mr. Ajay Trident, the group focuses on delivering quality, comfort, and affordability. He also serves as President of the Badlapur-Ambernath Builders Association and is a RERA Conciliator with MahaRERA. Along with building homes, he is dedicated to supporting communities and creating a better future for children. This mega project at Badlapur-Katrap is envisioned to become a defining landmark, designed to match the town's rising potential as a fast-growing residential and commercial hub.
+                    Founded on the principles of quality, integrity, and customer-first thinking, Trident Group Real
+                    Estate has built a strong and enduring reputation as one of the region's most reliable developers.
+                    Every Trident project reflects an unwavering focus on superior design, efficient planning, and
+                    sustainable development — from location selection to construction quality and timely delivery.With
+                    this landmark project, the goal is to introduce a future-ready, value-driven lifestyle for residents
+                    while contributing meaningfully to Badlapur's ongoing growth story.
                 </p>
                 <span id="readMoreToggle" class="read-more-btn">Read More</span>
             </div>
 
-            <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250" alt="Trident Vrindavan Logo" class="footer-logo">
+            <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250"
+                alt="Trident Vrindavan Logo" class="footer-logo">
 
             <div class="rera-text">
-                The project has been registered under the name <strong>Trident Vrindavan PARAMOUNT</strong> via MahaRERA registration number:
-                <strong>PM1330002502099</strong>, is available on the website
+                The project has been registered under the name <strong>Trident Vrindavan </strong> via MahaRERA
+                registration number:
+                <strong>PR1330002502221</strong>, is available on the website
                 <a href="https://maharera.mahaonline.gov.in" target="_blank">https://maharera.mahaonline.gov.in</a>.
             </div>
 
             <div class="disclaimer">
-                Disclaimer: All the specifications, design, facilities, dimensions, etc. are subject to the approval of the respective authorities &amp; developers and would be changed if necessary. The discretion remains with the developers.
+                Disclaimer: All the specifications, design, facilities, dimensions, etc. are subject to the approval of
+                the respective authorities &amp; developers and would be changed if necessary. The discretion remains
+                with the developers.
             </div>
 
             <div class="copyright-bar">
@@ -2900,9 +3026,10 @@
     <div class="popup-overlay" id="popupOverlay">
         <div class="popup-box">
             <button class="popup-close" id="popupCloseBtn">&times;</button>
-            
+
             <div class="popup-header">
-                <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250" alt="Trident Vrindavan Logo" class="popup-logo">
+                <img src="https://69dbb75eb9fe4e9da070d86a.imgix.net/vrindavan%20logo.png?w=1875&h=1250"
+                    alt="Trident Vrindavan Logo" class="popup-logo">
                 <h2 id="popupTitle">Request Location Details</h2>
             </div>
 
@@ -2983,16 +3110,16 @@
 
         /* --- Price Cards --- */
         const priceData = [
-            { type: "1 BHK", area: "436 Sqft", price: "₹ 31.99 Lakhs*" },
-            { type: "2 BHK", area: "637 Sqft", price: "₹ 40.99 Lakhs*" },
-            { type: "3 BHK", area: "803 Sqft", price: "₹ 57.99 Lakhs*" },
-            { type: "Shop", area: "225 Sqft", price: "₹ 79.99 Lakhs*" },
-            { type: "Office", area: "310 Sqft", price: "₹ 45.00 Lakhs*" },
-            { type: "Studio", area: "350 Sqft", price: "₹ 28.50 Lakhs*" }
+            { type: "1 BHK", area: "665-735 Sqft", price: "₹ 36.39-39.83 Lakhs*" },
+            { type: "1 BHK", area: "765-995 Sqft", price: "₹ 41.31-54.58 Lakhs*" },
+            { type: "2 BHK", area: "980-985 Sqft", price: "₹ 54.92-55.18 Lakhs*" },  
+            { type: "2 BHK", area: "1020-1095 Sqft", price: "₹ 56.97-60.80 Lakhs*" },  
+            { type: "Office", area: "3100-1320 Sqft", price: "₹ 71.26-72.28 Lakhs*" },
+            { type: "Studio", area: "1050-1010 Sqft", price: "₹ 81.73-81.99 Lakhs*" }
         ];
 
         const priceGrid = document.getElementById('priceGrid');
-        const floorplanImg = "https://TridentVrindavan.in/assets/images/floorplan/price.webp";
+        const floorplanImg = "https://69dbb75eb9fe4e9da070d86a.imgix.net/price.webp";
 
         priceData.forEach((item, index) => {
             const card = document.createElement('div');
@@ -3106,7 +3233,7 @@
         const playBtn = document.getElementById('playVideo');
         const closeModalBtn = document.getElementById('closeModalBtn');
         const ytPlayer = document.getElementById('ytPlayer');
-        const videoSrc = "https://www.youtube.com/embed/rj3p3mkYbz4?autoplay=1&rel=0";
+        // const videoSrc = "https://www.youtube.com/embed/rj3p3mkYbz4?autoplay=1&rel=0";
 
         playBtn.onclick = () => {
             modal.style.display = 'flex';
@@ -3378,4 +3505,5 @@
     </script>
 
 </body>
+
 </html>
