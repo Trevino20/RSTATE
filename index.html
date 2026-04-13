@@ -2809,10 +2809,7 @@
 
         <div class="location-grid">
             <div class="map-wrapper">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.845422842018!2d73.2384666!3d19.1144444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7930055555555%3A0x6b864073e5a5a5a5!2sTrident%20Vrindavan!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                    allowfullscreen="" loading="lazy">
-                </iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6427.345652824899!2d73.22110612017684!3d19.161506882364446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ed3f834bbc37%3A0xc86391f7e1d0b4a2!2sTrident%20Vrindavan!5e0!3m2!1sen!2sin!4v1776071011526!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>   
             </div>
 
             <div class="accordion" id="locationAccordion">
@@ -3229,31 +3226,40 @@
         });
 
         /* --- Virtual Tour Modal --- */
-        const modal = document.getElementById('videoModal');
-        const playBtn = document.getElementById('playVideo');
-        const closeModalBtn = document.getElementById('closeModalBtn');
-        const ytPlayer = document.getElementById('ytPlayer');
-        // const videoSrc = "https://www.youtube.com/embed/rj3p3mkYbz4?autoplay=1&rel=0";
 
-        playBtn.onclick = () => {
-            modal.style.display = 'flex';
-            ytPlayer.src = videoSrc;
-            document.body.style.overflow = 'hidden';
-        };
 
-        closeModalBtn.onclick = () => {
-            modal.style.display = 'none';
-            ytPlayer.src = "";
-            document.body.style.overflow = 'auto';
-        };
 
-        window.onclick = (e) => {
-            if (e.target === modal) {
-                modal.style.display = 'none';
-                ytPlayer.src = "";
-                document.body.style.overflow = 'auto';
-            }
-        };
+        document.querySelector('.play-circle').addEventListener('click', function (e) {
+            e.preventDefault();
+            openPopup('Request Virtual Tour');
+        });
+
+
+        // const modal = document.getElementById('videoModal');
+        // const playBtn = document.getElementById('playVideo');
+        // const closeModalBtn = document.getElementById('closeModalBtn');
+        // const ytPlayer = document.getElementById('ytPlayer');
+        // // const videoSrc = "https://www.youtube.com/embed/rj3p3mkYbz4?autoplay=1&rel=0";
+
+        // playBtn.onclick = () => {
+        //     modal.style.display = 'flex';
+        //     ytPlayer.src = videoSrc;
+        //     document.body.style.overflow = 'hidden';
+        // };
+
+        // closeModalBtn.onclick = () => {
+        //     modal.style.display = 'none';
+        //     ytPlayer.src = "";
+        //     document.body.style.overflow = 'auto';
+        // };
+
+        // window.onclick = (e) => {
+        //     if (e.target === modal) {
+        //         modal.style.display = 'none';
+        //         ytPlayer.src = "";
+        //         document.body.style.overflow = 'auto';
+        //     }
+        // };
 
         /* --- Accordion --- */
         const accordionItems = document.querySelectorAll('.accordion-item');
